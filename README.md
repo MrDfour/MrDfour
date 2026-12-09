@@ -1,1 +1,48 @@
-PGgyIGFsaWduPSJjZW50ZXIiPkZlcm5hbmRvIEFsYmVydG8gTWFydMOtbmV6IFJpY288L2gyPgo8aDMgYWxpZ249ImNlbnRlciI+RXN0dWRpYW50ZSBkZSBJbmdlbmllcsOtYSBlbiBTaXN0ZW1hcyBDb21wdXRhY2lvbmFsZXMgwrcgTGljZW5jaWFkbyBlbiBEZXJlY2hvPC9oMz4KCiAgICA8cCBhbGlnbj0ibGVmdCI+CiAgPGltZyBzcmM9Imh0dHBzOi8va29tYXJldi5jb20vZ2hwdmMvP3VzZXJuYW1lPW1yZGZvdXImbGFiZWw9UHJvZmlsZSUyMHZpZXdzJmNvbG9yPTBlNzViNiZzdHlsZT1mbGF0IiBhbHQ9Im1yZGZvdXIiIC8+CiAgICA8L3A+CgogICAgPGgzIGFsaWduPSJsZWZ0Ij5TdGF0czwvaDM+CgogICAgPHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL01yRGZvdXIiPgogICAgPGltZyBhbHQ9Ik1yRGZvdXIncyBHaXRIdWIgU3RhdHMiIHNyYz0iaHR0cHM6Ly9naXRodWItcmVhZG1lLXN0YXRzLnZlcmNlbC5hcHAvYXBpP3VzZXJuYW1lPU1yRGZvdXImc2hvd19pY29ucz10cnVlJmNvdW50X3ByaXZhdGU9dHJ1ZSZ0aGVtZT1heXUtbWlyYWdlIiBoZWlnaHQ9IjE4MCIgLz4KICA8L2E+CiAgPGEgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL01yRGZvdXIiPgogICAgPGltZyBhbHQ9Ik1yRGZvdXIncyBHaXRIdWIgU3RyZWFrIiBzcmM9Imh0dHBzOi8vZ2l0aHViLXJlYWRtZS1zdHJlYWstc3RhdHMuaGVyb2t1YXBwLmNvbS8/dXNlcj1NckRmb3VyJnRoZW1lPWF5dS1taXJhZ2UiIGhlaWdodD0iMTgwIiAvPgogIDwvYT4KPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL01yRGZvdXIiPgogICAgPGltZyBhbHQ9IlRvcCBMYW5ndWFnZXMiIHNyYz0iaHR0cHM6Ly9naXRodWItcmVhZG1lLXN0YXRzLnZlcmNlbC5hcHAvYXBpL3RvcC1sYW5ncy8/dXNlcm5hbWU9TXJEZm91ciZsYXlvdXQ9Y29tcGFjdCZ0aGVtZT1heXUtbWlyYWdlIiBoZWlnaHQ9IjE4MCIgLz4KICA8L2E+CjwvcD4KCi0tLQoKPGgzIGFsaWduPSJsZWZ0Ij5UZWNoIFN0YWNrPC9oMz4KClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9Y3BwKV0oaHR0cHM6Ly9pc29jcHAub3JnLyAiQysrIikKW1shXShodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9amF2YSldKGh0dHBzOi8vd3d3LmphdmEuY29tLyAiSmF2YSIpClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9anMpXShodHRwczovL2RldmVsb3Blci5tb3ppbGxhLm9yZy9lbi1VUy9kb2NzL1dlYi9KYXZhU2NyaXB0ICJKYXZhU2NyaXB0IikKW1shXShodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9dHMpXShodHRwczovL3d3dy50eXBlc2NyaXB0bGFuZy5vcmcvICJUeXBlU2NyaXB0IikKW1shXShodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9cGhwKV0oaHR0cHM6Ly93d3cucGhwLm5ldC8gIlBIUCIpClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9bXlzcWwpXShodHRwczovL3d3dy5teXNxbC5jb20vICJNeVNRTCIpClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9cHkpXShodHRwczovL3B5dGhvbi5vcmcvICJQeXRob24iKQpbIVtdKGh0dHBzOi8vc2tpbGxpY29ucy5kZXYvaWNvbnM/aT1wb3dlcnNoZWxsKV0oaHR0cHM6Ly9sZWFybi5taWNyb3NvZnQuY29tL3Bvd2Vyc2hlbGwvICJQb3dlclNoZWxsIikKW1shXShodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9bm9kZWpzKV0oaHR0cHM6Ly9ub2RlanMub3JnLyAiTm9kZS5qcyIpClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9Z2l0KV0oaHR0cHM6Ly9naXQtc2NtLmNvbS8gIkdpdCIpClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9Z2l0aHViKV0oaHR0cHM6Ly9naXRodWIuY29tLyAiR2l0SHViIikKW1shXShodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9dnNjb2RlKV0oaHR0cHM6Ly9jb2RlLnZpc3VhbHN0dWRpby5jb20vICJWUyBDb2RlIikKW1shXShodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9ZmlyZWJhc2UpXShodHRwczovL2ZpcmViYXNlLmdvb2dsZS5jb20vICJGaXJlYmFzZSIpClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9Y2xvdWRmbGFyZSldKGh0dHBzOi8vd3d3LmNsb3VkZmxhcmUuY29tLyAiQ2xvdWRmbGFyZSIpClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9aHRtbCldKGh0dHBzOi8vZGV2ZWxvcGVyLm1vemlsbGEub3JnL2VuLVVTL2RvY3MvV2ViL0hUTUwgIkhUTUwiKQpbIVtdKGh0dHBzOi8vc2tpbGxpY29ucy5kZXYvaWNvbnM/aT1jc3MpXShodHRwczovL2RldmVsb3Blci5tb3ppbGxhLm9yZy9lbi1VUy9kb2NzL1dlYi9DU1MgIkNTUyIpClthXyhodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9YmFzaCldKGh0dHBzOi8vd3d3LmdudS5vcmcvc29mdHdhcmUvYmFzaC8gIkJhc2giKQpbIVtdKGh0dHBzOi8vc2tpbGxpY29ucy5kZXYvaWNvbnM/aT1kYXJ0KV0oaHR0cHM6Ly9kYXJ0LmRldi8gIkRhcnQiKQpbIVtdKGh0dHBzOi8vc2tpbGxpY29ucy5kZXYvaWNvbnM/aT1rb3RsaW4pXShodHRwczovL2tvdGxpbmxhbmcub3JnLyAiS290bGluIikKW1shXShodHRwczovL3NraWxsaWNvbnMuZGV2L2ljb25zP2k9bGludXgpXShodHRwczovL3d3dy5saW51eC5vcmcvICJMaW51eCIpCg==
+<h2 align="center">Fernando Alberto Martínez Rico</h2>
+<h3 align="center">Estudiante de Ingeniería en Sistemas Computacionales • Licenciado en Derecho</h3>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=mrdfour&label=Profile%20views&color=0e75b6&style=flat" alt="mrdfour" />
+</p>
+
+<h3 align="left">Stats</h3>
+
+<p align="center">
+  <a href="https://github.com/MrDfour">
+    <img alt="MrDfour's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=MrDfour&show_icons=true&count_private=true&theme=ayu-mirage" height="180" />
+  </a>
+  <a href="https://github.com/MrDfour">
+    <img alt="MrDfour's GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=MrDfour&theme=ayu-mirage" height="180" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MrDfour">
+    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrDfour&layout=compact&theme=ayu-mirage" height="180" />
+  </a>
+</p>
+
+---
+
+<h3 align="left">Tech Stack</h3>
+
+[![](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/ "C++")
+[![](https://skillicons.dev/icons?i=java)](https://www.java.com/ "Java")
+[![](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript "JavaScript")
+[![](https://skillicons.dev/icons?i=ts)](https://www.typescriptlang.org/ "TypeScript")
+[![](https://skillicons.dev/icons?i=php)](https://www.php.net/ "PHP")
+[![](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/ "MySQL")
+[![](https://skillicons.dev/icons?i=py)](https://python.org/ "Python")
+[![](https://skillicons.dev/icons?i=powershell)](https://learn.microsoft.com/powershell/ "PowerShell")
+[![](https://skillicons.dev/icons?i=nodejs)](https://nodejs.org/ "Node.js")
+[![](https://skillicons.dev/icons?i=git)](https://git-scm.com/ "Git")
+[![](https://skillicons.dev/icons?i=github)](https://github.com/ "GitHub")
+[![](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/ "VS Code")
+[![](https://skillicons.dev/icons?i=firebase)](https://firebase.google.com/ "Firebase")
+[![](https://skillicons.dev/icons?i=cloudflare)](https://www.cloudflare.com/ "Cloudflare")
+[![](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML "HTML")
+[![](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS "CSS")
+[![](https://skillicons.dev/icons?i=bash)](https://www.gnu.org/software/bash/ "Bash")
+[![](https://skillicons.dev/icons?i=dart)](https://dart.dev/ "Dart")
+[![](https://skillicons.dev/icons?i=kotlin)](https://kotlinlang.org/ "Kotlin")
+[![](https://skillicons.dev/icons?i=linux)](https://www.linux.org/ "Linux")
