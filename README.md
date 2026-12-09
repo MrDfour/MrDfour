@@ -1,6 +1,12 @@
 <h2 align="center">Fernando Alberto Martínez Rico</h2>
 <h3 align="center">Estudiante de Ingeniería en Sistemas Computacionales • Licenciado en Derecho</h3>
 
+<p align="center">
+  <a href="https://github.com/MrDfour">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFD166&center=true&vCenter=true&width=500&lines=AI-Powered+Developer;Systems+Engineering+Student;Law+Graduate" alt="Typing SVG" />
+  </a>
+</p>
+
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=mrdfour&label=Profile%20views&color=0e75b6&style=flat" alt="mrdfour" />
 </p>
@@ -9,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/MrDfour">
-    <img alt="MrDfour's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=MrDfour&show_icons=true&count_private=true&theme=ayu-mirage" height="180" />
+    <img alt="MrDfour's GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrDfour&theme=ayu_mirage" height="180" />
   </a>
   <a href="https://github.com/MrDfour">
     <img alt="MrDfour's GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=MrDfour&theme=ayu-mirage" height="180" />
@@ -18,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/MrDfour">
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrDfour&layout=compact&theme=ayu-mirage" height="180" />
+    <img alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MrDfour&theme=ayu_mirage" height="180" />
   </a>
 </p>
 
